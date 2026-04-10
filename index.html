@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Influence of AI in Modern Era</title>
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    padding: 0 20px;
+}
+
+/* Header Styles */
+.site-header {
+    padding: 20px 0;
+    margin-bottom: 40px;
+}
+
+.header-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    color: #2c3e50;
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #007bff;
+}
+
+/* Main Layout - 2 Columns */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.content {
+    flex: 1;
+    min-width: 60%;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.sidebar {
+    width: 300px;
+}
+
+/* Typography & Tag Styles */
+h2, h3 {
+    color: #2c3e50;
+    margin: 25px 0 15px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    color: #007bff;
+}
+
+.post-header {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.post-header h2 {
+    margin-top: 0;
+    font-size: 32px;
+}
+
+.meta {
+    font-size: 0.9em;
+    color: #777;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 30px 0;
+}
+
+/* Lists */
+ul, ol {
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+
+dl {
+    margin-bottom: 20px;
+}
+
+dt {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+/* Quotes and Code */
+blockquote {
+    font-style: italic;
+    color: #555;
+    border-left: 4px solid #007bff;
+    padding-left: 15px;
+    margin: 20px 0;
+    background-color: #f4f6f8;
+    padding: 15px;
+}
+
+pre {
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+code {
+    font-family: 'Courier New', Courier, monospace;
+    padding: 2px 4px;
+    border-radius: 3px;
+}
+
+kbd {
+    border-radius: 3px;
+    font-family: monospace;
+    padding: 2px 4px;
+    font-size: 0.85em;
+}
+
+/* Media Elements */
+figure {
+    margin: 20px 0;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+figcaption {
+    font-size: 0.85em;
+    margin-top: 8px;
+    text-align: center;
+}
+
+video, audio, iframe {
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* Forms */
+fieldset {
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+button {
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Sidebar Widgets */
+.widget {
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.widget h3 {
+    margin-top: 0;
+    font-size: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.widget ul {
+    list-style: square;
+    margin-left: 15px;
+}
+
+.widget ul li {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+    }
+    
+    .header-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav ul {
+        margin-top: 15px;
+        padding: 0;
+    }
+    
+    nav ul li {
+        margin: 0 10px;
+    }
+}
+</style>
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="site-header">
+        <div class="header-inner">
+            <h1 class="logo">TechThoughts</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Articles</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Main Content Area -->
+        <main class="content">
+            <article class="post">
+                <header class="post-header">
+                    <h2>Influence of AI in the Modern Era</h2>
+                    <p class="meta">Published on <time datetime="2026-04-10">April 10, 2026</time> by <strong>Author Name</strong></p>
+                </header>
+
+                <!-- Basic text formatting -->
+                <p>The dawn of the 21st century has brought about unprecedented technological advancements, but none as transformative as <b>Artificial Intelligence (AI)</b>. What was once the realm of <i>science fiction</i> has now become a <u>tangible reality</u>, shaping every facet of our daily lives.</p>
+
+                <p>We often use terms interchangeably, but it's <strong>crucial</strong> to understand the nuances. For example, <em>Machine Learning</em> is a subset of AI.</p>
+
+                <hr>
+
+                <!-- Multimedia and embedded content -->
+                <h3>Visualizing the AI Landscape</h3>
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800" alt="Abstract visualization of an artificial neural network">
+                    <figcaption>Fig 1. A representation of a neural network processing data streams.</figcaption>
+                </figure>
+
+                <h3>Listening to AI Perspectives</h3>
+                <p>Listen to this short podcast intro about AI ethics:</p>
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+
+                <h3>AI in Action</h3>
+                <p>Watch this brief clip explaining deep learning concepts:</p>
+                <video controls width="100%">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+                <h3>Embedded Resources</h3>
+                <p>Below is a dynamic Wikipedia page embedded for further reading:</p>
+                <iframe src="https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence" width="100%" height="300" title="Wikipedia Portal on AI"></iframe>
+
+                <hr>
+
+                <!-- Lists -->
+                <h3>Key Areas of Impact</h3>
+                <p>The influence is widespread:</p>
+                <ul>
+                    <li>Healthcare diagnostics</li>
+                    <li>Financial forecasting</li>
+                    <li>Autonomous transportation</li>
+                </ul>
+
+                <p>Steps to implement simple AI:</p>
+                <ol>
+                    <li>Gather data</li>
+                    <li>Train the model</li>
+                    <li>Deploy and monitor</li>
+                </ol>
+
+                <h3>Terminology Dictionary</h3>
+                <dl>
+                    <dt>Algorithm</dt>
+                    <dd>A set of rules or instructions given to an AI to help it learn on its own.</dd>
+                    <dt>Deep Learning</dt>
+                    <dd>A technique that teaches computers to do what comes naturally to humans: learn by example.</dd>
+                </dl>
+
+                <hr>
+
+                <!-- Tables -->
+                <h3>AI vs Traditional Computing</h3>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Traditional Computing</th>
+                            <th>Artificial Intelligence</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Problem Solving</td>
+                            <td>Rule-based (If-Then)</td>
+                            <td>Pattern recognition</td>
+                        </tr>
+                        <tr>
+                            <td>Adaptability</td>
+                            <td>Static</td>
+                            <td>Dynamic (Learns from data)</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Data based on recent technological surveys.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <hr>
+
+                <!-- Quotations and Code -->
+                <h3>Expert Opinions</h3>
+                <blockquote cite="https://example.com/ai-quote">
+                    <p>"AI is likely to be either the best or worst thing to happen to humanity."</p>
+                    <footer>— <cite>Stephen Hawking</cite></footer>
+                </blockquote>
+
+                <p>When coding a basic perception, you might write <q>Hello World</q> in Python like this:</p>
+                <pre><code>print("Hello, AI World!")</code></pre>
+                
+                <p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to exit the script in the terminal.</p>
+                <p>The output would roughly look like <samp>Process finished with exit code 0</samp>.</p>
+                
+                <p>In mathematics, we might define a function <var>f(x)</var> = x^2 for basic predictions.</p>
+
+                <hr>
+                
+                <!-- Forms -->
+                <h3>Share Your Thoughts</h3>
+                <form action="#" method="get">
+                    <fieldset>
+                        <legend>Reader Feedback</legend>
+                        <label for="fname">First name:</label><br>
+                        <input type="text" id="fname" name="fname" value="John"><br><br>
+                        
+                        <label for="rating">Rate this article:</label>
+                        <select id="rating" name="rating">
+                            <option value="excellent">Excellent</option>
+                            <option value="good">Good</option>
+                            <option value="average">Average</option>
+                        </select><br><br>
+
+                        <label for="comments">Comments:</label><br>
+                        <textarea id="comments" name="comments" rows="4" cols="50"></textarea><br><br>
+                        
+                        <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+                        <label for="subscribe">Subscribe to newsletter</label><br><br>
+
+                        <button type="submit">Submit Feedback</button>
+                    </fieldset>
+                </form>
+
+            </article>
+        </main>
+
+        <!-- Sidebar / Aside -->
+        <aside class="sidebar">
+            <div class="widget">
+                <h3>About the Author</h3>
+                <p>An AI enthusiast exploring the intersection of technology and society.</p>
+                <img src="https://images.unsplash.com/photo-1531297171925-565451dbca59?auto=format&fit=crop&q=80&w=300" alt="Tech setup" style="max-width: 100%; height: auto;">
+            </div>
+
+            <div class="widget">
+                <h3>Related Topics</h3>
+                <ul>
+                    <li><a href="#">Machine Learning</a></li>
+                    <li><a href="#">Neural Networks</a></li>
+                    <li><a href="#">Ethics in AI</a></li>
+                    <li><a href="#">Future of Work</a></li>
+                </ul>
+            </div>
+            
+            <div class="widget">
+                <h3>Sponsors</h3>
+                <p>Support our blog by visiting our sponsors.</p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 TechThoughts. All rights reserved.</p>
+        <p>Built with plain HTML &amp; CSS.</p>
+    </footer>
+
+</body>
+</html>
